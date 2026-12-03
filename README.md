@@ -1,6 +1,5 @@
 **→ the finished project: [tribe v2 interpretability dashboard](learning/tribe-app/) · [live app](https://tribe-v2-interpretability.streamlit.app)**
 
-# tribe-dashboard
 # tribe v2 interpretability dashboard ᯓ★
 
 an interactive dashboard for exploring and interpreting [Meta's TRIBE v2](https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/),
