@@ -3,10 +3,6 @@
 # tribe-dashboard
 # tribe v2 interpretability dashboard ᯓ★
 
-> 🚧 **work in progress** i'm building this as a side project to learn ML
-> tooling, model interpretability, and neuroimaging visualization. it's going to
-> be a little scrappy as it comes together — the roadmap below is for tracking the situation.
-
 an interactive dashboard for exploring and interpreting [Meta's TRIBE v2](https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/),
 an open-source foundation model that predicts human brain responses (fmri
 activation) to images, audio, and text. the project builds tooling *around*
