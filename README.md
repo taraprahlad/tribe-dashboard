@@ -52,12 +52,11 @@ this is going to double as my progress tracker. boxes get checked as features la
 - [X] gradient saliency maps
 - [X] integrated gradients via captum
 - [X] input ablation
-- [ ] cross-stimulus representation analysis
+- [X] cross-stimulus representation analysis
 
 **ship**
-- [ ] deploy (hugging face spaces / streamlit cloud)
-- [ ] polish readme with screenshots
-- [ ] write-up / blog post (might be better to link notion)
+- [X] deploy (hugging face spaces / streamlit cloud)
+- [X] write-up / blog post
 
 ## let's get started!
 
